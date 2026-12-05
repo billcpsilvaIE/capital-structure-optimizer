@@ -1,17 +1,21 @@
-You should have the following documents: 
-Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_BloombergData.xlsx 
-Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Code.ipynb 
+You should have the following documents:
+Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_BloombergData.xlsx
+Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Code.ipynb
 clean_panel.csv
-Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Manuscript.pdf 
-Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Slides.pdf 
+Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Manuscript.pdf
+Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Slides.pdf
 
-Simple instructions for the ipynb:
-1. Open https://colab.research.google.com, choose File > Upload notebook and select the .ipynb file.
+Code links (same notebook):
+Google Colab (runs in the browser): https://colab.research.google.com/github/billcpsilvaIE/capital-structure-optimizer/blob/main/Capital_Structure_Optimizer_Bill_Silva_2027MIFAG2_Code.ipynb
+GitHub repository (notebook and clean_panel.csv): https://github.com/billcpsilvaIE/capital-structure-optimizer
+
+Simple instructions for the notebook:
+1. Open the Google Colab link above and sign in with any Google account. Nothing needs to be uploaded to Colab beforehand.
 2. Choose Runtime > Run all.
-3. When Block 1 asks for a file, upload clean_panel.csv. The full run takes about 5 minutes.
+3. When Block 1 asks for a file, upload clean_panel.csv (download it from the GitHub repository above, or use the copy in this package). The full run takes about 5 minutes.
 4. To test another company, edit COMPANY_NAME and DEMO_YEAR (2021-2025) in Block 21 and run that cell only.
 
-How to read the final results (Block 21): 
+How to read the final results (Block 21):
 TODAY is the company's current debt. OPTIMAL (Damodaran's table) and OPTIMAL (ML rating) are the debt levels with the lowest WACC (cost of capital), each with its rating and estimated value change. The chart peak is the optimum and the dashed line is today. An ML optimum at 60% means "at least this much". Block 18 shows the headline results for all companies.
 
 All possible companies (type this in "COMPANY_NAME"):
@@ -759,4 +763,3 @@ ZEBRA TECHNOLOGIES CORP-CL A
 ZIMMER BIOMET HOLDINGS INC
 ZOETIS INC
 ZURN ELKAY WATER SOLUTIONS C
-
